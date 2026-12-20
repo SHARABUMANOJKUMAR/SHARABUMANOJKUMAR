@@ -1,13 +1,13 @@
-<div align="center">
+
 
 <!-- PHOTO: upload your photo to this repo as profile.jpg and keep this line. Or delete this <img> and GitHub will still show your avatar above. -->
 <img src="https://github.com/SHARABUMANOJKUMAR.png" alt="Sarabu Manoj Kumar" width="160" style="border-radius: 50%;" />
 
-# Sarabu Manoj Kumar
+# Sarabu Manoj Kumar — AI Engineer at Shaivika Groups
 
 ### Building AI. Empowering People.
 
-**Founder, Shaivika Groups · Kadapa, Andhra Pradesh, India**
+**AI Engineer at Shaivika Groups · Kadapa, Andhra Pradesh, India**
 
 *Building Technology. Empowering People. Creating Innovation.*
 
@@ -22,7 +22,7 @@
 
 ## 👋 About Me
 
-I'm **Sarabu Manoj Kumar**, founder of **Shaivika Groups** from **Kadapa, Andhra Pradesh**. I build practical AI products for Indian students, colleges and businesses — starting from a small town, shipping to real users.
+I'm **Sarabu Manoj Kumar**, an AI Engineer at **Shaivika Groups** from **Kadapa, Andhra Pradesh**. I build practical AI products for Indian students, colleges and businesses — starting from a small town, shipping to real users.
 
 My flagship product, **CampusRAG Tutor**, helps college students never miss a fee or exam deadline by answering their questions instantly from official college documents. Through **KaizenQ LMS by Shaivika Groups**, I teach Generative AI, LLMs and Agentic AI to students across India.
 
