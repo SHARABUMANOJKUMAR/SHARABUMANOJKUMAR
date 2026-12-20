@@ -1,17 +1,7 @@
-# GitHub Profile README — Ready to Push
-
-**Repo:** `SHARABUMANOJKUMAR/SHARABUMANOJKUMAR` (create this repo with the exact same name as your username — GitHub then shows its README on your profile).
-**File:** `README.md` at repo root.
-**Before pushing:** Replace the photo URL note below with your real profile photo (upload your photo to the repo as `profile.jpg`, or use your GitHub avatar — the `?` placeholders are marked clearly). Do not invent stats — the stats cards below show your *real* GitHub numbers automatically.
-
----
-
-## Copy-paste README (from the next line)
-
 <div align="center">
 
 <!-- PHOTO: upload your photo to this repo as profile.jpg and keep this line. Or delete this <img> and GitHub will still show your avatar above. -->
-<img src="./profile.jpg" alt="Sarabu Manoj Kumar" width="160" style="border-radius: 50%;" />
+<img src="https://github.com/SHARABUMANOJKUMAR.png" alt="Sarabu Manoj Kumar" width="160" style="border-radius: 50%;" />
 
 # Sarabu Manoj Kumar
 
@@ -137,18 +127,4 @@ I share the journey openly — demos, lessons and honest progress from Kadapa:
 
 ---
 
-## End of copy-paste README
-
-## Push checklist (5 minutes)
-1. GitHub → **New repository** → name it exactly `SHARABUMANOJKUMAR` → Public → tick "Add a README file" → Create.
-2. Open the README → Edit → delete default text → paste everything between "Copy-paste README" markers above → Commit.
-3. Upload your photo: **Add file → Upload files** → `profile.jpg` (square crop of your photo). If you skip this, delete the `<img src="./profile.jpg"...>` line so no broken image shows.
-4. Verify social links: LinkedIn/X/Instagram/YouTube URLs above use the handles from the claim checklist — push only after claiming each handle (or temporarily remove badges for unclaimed handles; a dead link hurts trust).
-5. Profile settings (github.com/settings/profile): Name `Sarabu Manoj Kumar`, Bio `Founder, Shaivika Groups · Building CampusRAG Tutor — AI for college students · Kadapa, India`, Location `Kadapa, Andhra Pradesh, India`, Website `https://sarabu-manoj-kumar-shaivika.vercel.app`.
-6. Pin repos: profile → **Customize your pins** → CampusRAG, KaizenQ LMS, prbuilder, Shaivika Labs + 2 best others.
-7. Each pinned repo: add topics (`rag`, `llm`, `edtech`, `ai-tutor`, `agentic-ai`, `india`), website URL = live demo, README with screenshots + brand-page link.
-
-**Honesty notes:** Stats cards pull real GitHub data (never hand-typed). No follower/user/revenue numbers are claimed anywhere in this README. The FMH session and KaizenQ teaching are real (Dec 2026). Update the "Building in Public" bullets monthly with real milestones only.
-
----
-*Prepared by Shaivika IT Technologies | Shaivika Groups — Search Brand Domination Pack, Dec 2026.*
+##
