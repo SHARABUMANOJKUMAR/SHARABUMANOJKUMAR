@@ -1,6 +1,6 @@
 <!-- Animated gradient header banner (capsule-render) -->
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=230&section=header&text=Sarabu%20Manoj%20Kumar&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%20Engineer%20%26%20Team%20Lead%20at%20Shaivika%20Groups&descAlignY=56&descSize=19" width="100%" alt="Sarabu Manoj Kumar — AI Engineer & Team Lead at Shaivika Groups"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=230&section=header&text=Sarabu%20Manoj%20Kumar&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%20Engineer%20%26amp%3B%20Team%20Lead%20at%20Shaivika%20Groups&descAlignY=56&descSize=19" width="100%" alt="Sarabu Manoj Kumar — AI Engineer & Team Lead at Shaivika Groups"/>
 
 <img src="https://github.com/SHARABUMANOJKUMAR.png" width="170" alt="Sarabu Manoj Kumar"/>
 
@@ -8,7 +8,7 @@
 
 ### 🤖 AI Engineer & Team Lead at Shaivika Groups | Building AI Products for Indian Students
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=8B5CF6&center=true&vCenter=true&width=760&lines=AI+Engineer+%26+Team+Lead;Open+to+AI+Engineering+Opportunities;Building+CampusRAG+Tutor;Teaching+Agentic+AI" alt="AI Engineer & Team Lead — Open to AI Engineering Opportunities — Building CampusRAG Tutor — Teaching Agentic AI"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=8B5CF6&center=true&vCenter=true&width=760&lines=AI+Engineer;Team+Lead+at+Shaivika+Groups;Open+to+AI+Engineering+Opportunities;Building+CampusRAG+Tutor;Teaching+Agentic+AI" alt="AI Engineer & Team Lead — Open to AI Engineering Opportunities — Building CampusRAG Tutor — Teaching Agentic AI"/>
 
 <p><em>Building AI products and learning experiences for Indian students — from Kadapa, Andhra Pradesh.</em></p>
 
