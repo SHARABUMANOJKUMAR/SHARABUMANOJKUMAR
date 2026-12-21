@@ -1,21 +1,28 @@
 <!-- Animated gradient header banner (capsule-render) -->
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=230&section=header&text=Sarabu%20Manoj%20Kumar&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%20Engineer%20at%20Shaivika%20Groups&descAlignY=56&descSize=19" width="100%" alt="Sarabu Manoj Kumar — AI Engineer at Shaivika Groups"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=230&section=header&text=Sarabu%20Manoj%20Kumar&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%20Engineer%20%26%20Team%20Lead%20at%20Shaivika%20Groups&descAlignY=56&descSize=19" width="100%" alt="Sarabu Manoj Kumar — AI Engineer & Team Lead at Shaivika Groups"/>
 
 <img src="https://github.com/SHARABUMANOJKUMAR.png" width="170" alt="Sarabu Manoj Kumar"/>
 
 # 👋 Hi, I'm Sarabu Manoj Kumar
 
-### 🤖 AI Engineer at Shaivika Groups | Building AI Products for Indian Students
+### 🤖 AI Engineer & Team Lead at Shaivika Groups | Building AI Products for Indian Students
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=8B5CF6&center=true&vCenter=true&width=760&lines=AI+Engineer;Open+to+AI+Engineering+Opportunities;Building+CampusRAG+Tutor;Teaching+Agentic+AI" alt="AI Engineer — Open to AI Engineering Opportunities — Building CampusRAG Tutor — Teaching Agentic AI"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=8B5CF6&center=true&vCenter=true&width=760&lines=AI+Engineer+%26+Team+Lead;Open+to+AI+Engineering+Opportunities;Building+CampusRAG+Tutor;Teaching+Agentic+AI" alt="AI Engineer & Team Lead — Open to AI Engineering Opportunities — Building CampusRAG Tutor — Teaching Agentic AI"/>
 
 <p><em>Building AI products and learning experiences for Indian students — from Kadapa, Andhra Pradesh.</em></p>
 
-<img src="https://img.shields.io/badge/Open%20to-AI%20Engineering%20Opportunities-16A34A?style=for-the-badge" alt="Open to AI Engineering opportunities"/>
+<img src="https://img.shields.io/badge/Open%20to-AI%20Engineering%20Opportunities%20%26%20Collaborations-16A34A?style=for-the-badge" alt="Open to AI Engineering opportunities and collaborations"/>
 <img src="https://komarev.com/ghpvc/?username=SHARABUMANOJKUMAR&label=Profile%20views&color=6D28D9&style=for-the-badge" alt="Profile views"/>
 
-<p><strong>💼 Open to AI Engineering opportunities</strong> — interested in AI Engineer roles and ready to work.</p>
+<p><strong>💼 Open to AI Engineering opportunities & collaborations</strong> — interested in AI Engineer roles and ready to work.</p>
+
+<p>
+<a href="https://www.linkedin.com/in/sarabu-manoj-kumar"><img src="https://img.shields.io/badge/LinkedIn-Sarabu_Manoj_Kumar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:shaivikagroups@gmail.com"><img src="https://img.shields.io/badge/Email-shaivikagroups@gmail.com-0D9488?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://x.com/SarabuManojKumar"><img src="https://img.shields.io/badge/X-@SarabuManojKumar-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
+<a href="https://wa.me/917981431094"><img src="https://img.shields.io/badge/WhatsApp-+91_79814_31094-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/></a>
+</p>
 
 </div>
 
@@ -23,12 +30,32 @@
 
 ## 🙋 About Me
 
-I'm an **AI Engineer at Shaivika Groups**, building AI products and learning experiences for Indian students — from Kadapa, Andhra Pradesh.
+I'm an **AI Engineer & Team Lead at Shaivika Groups**, building AI products and learning experiences for Indian students — from Kadapa, Andhra Pradesh.
 
 - 🎓 I build practical AI tools that solve real student problems — like answers buried in college PDFs and notice boards.
 - 🧠 My focus areas: **RAG systems · LLM applications · Agentic AI · EdTech · AI for Indian languages**
 - 🤝 I teach and mentor through webinars and workshops, and I share the journey openly — demos, lessons and honest progress.
-- 💼 **Open to AI Engineering opportunities:** interested in AI Engineer roles and ready to work.
+- 💼 **Open to AI Engineering opportunities & collaborations:** interested in AI Engineer roles and ready to work.
+
+## 🤝 Why Connect With Me
+
+<div align="center">
+
+![AI Engineer & Team Lead](https://img.shields.io/badge/AI%20Engineer-%26%20Team%20Lead-6D28D9?style=for-the-badge)
+![250+ Students Trained](https://img.shields.io/badge/250%2B-Students%20Trained-0D9488?style=for-the-badge)
+![Bootcamps in 3 States](https://img.shields.io/badge/Bootcamps-3%20States-1E3A8A?style=for-the-badge)
+![Live Product](https://img.shields.io/badge/Live%20Product-CampusRAG%20Tutor-16A34A?style=for-the-badge)
+![RAG & LLM Expertise](https://img.shields.io/badge/RAG%20%26%20LLM-Expertise-DB2777?style=for-the-badge)
+
+</div>
+
+- 🚀 **Shipped a live AI product:** **CampusRAG Tutor** — a live SaaS-style AI tutor that answers student questions only from official college documents, with sources shown.
+- 🧠 **RAG / LLM expertise:** I design and build RAG systems, LLM applications and Agentic AI workflows for real student use cases.
+- 👥 **Team leadership:** As AI Engineer & Team Lead at Shaivika Groups, I lead AI product work across Shaivika Groups, CampusRAG Tutor, KaizenQ LMS and Shaivika AI Labs.
+- 🎓 **Proven teaching impact:** Generative AI mentor who has trained **250+ students**; hosted bootcamps on Git & GitHub, Python, Java and Generative AI across **3 states**, with the best feedback from participants.
+- 💼 **Career outcomes:** Active bootcamp participants received resume and portfolio building support, and some were provided internship opportunities at Shaivika Groups.
+
+**Open to AI Engineering opportunities & collaborations** — let's connect on [LinkedIn](https://www.linkedin.com/in/sarabu-manoj-kumar) or by [email](mailto:shaivikagroups@gmail.com).
 
 ## 🏢 Ventures
 
@@ -149,7 +176,9 @@ The languages, frameworks and platforms I use to build and ship AI products for 
 
 <img src="https://streak-stats.demolab.com?user=SHARABUMANOJKUMAR&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
 
-### 🏆 Achievement Cards
+### 🏆 Trophy Shelf & Achievement Cards
+
+<img src="https://trophy.ryglcloud.net/?username=SHARABUMANOJKUMAR&theme=tokyonight&row=1&column=6&margin-w=15&margin-h=15" alt="GitHub profile trophy shelf"/>
 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SHARABUMANOJKUMAR&theme=tokyonight" alt="Profile achievement card"/>
 
@@ -157,6 +186,8 @@ The languages, frameworks and platforms I use to build and ship AI products for 
 <img height="200" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=SHARABUMANOJKUMAR&theme=tokyonight" alt="Top languages by repo card"/>
 
 ### 📈 Contribution Activity
+
+<img src="https://github-readme-activity-graph-tau.vercel.app/graph?username=SHARABUMANOJKUMAR&bg_color=0d1117&color=8b5cf6&line=2dd4bf&point=ffffff&area=true&hide_border=true&custom_title=Contribution%20Activity" width="100%" alt="Contribution activity graph"/>
 
 <img src="https://ghchart.rshah.org/8b5cf6/SHARABUMANOJKUMAR" alt="Contribution activity chart"/>
 
@@ -172,7 +203,7 @@ I share the journey openly — demos, lessons and honest progress from Kadapa:
 - 🚀 **Shipping:** CampusRAG Tutor improvements, workshop demos and student tools — watch this space
 - 📄 **Latest (21 Dec 2026):** CampusRAG Tutor hackathon report published — [read the project report](https://drive.google.com/file/d/1UNM6N-qa7dnnUxSl9iBcU8jGganq_5-r/view?usp=drivesdk) · Mentoring the free **Agentic AI Webinar** on 22 Dec 2026
 - ✍️ **Writing:** Student-friendly guides on RAG & Agentic AI on my [brand page](https://sarabu-manoj-kumar-shaivika.vercel.app)
-- 🤝 **Open to:** AI Engineer roles · College pilots for CampusRAG Tutor · AI workshops for student communities · collaborations that help Indian students
+- 🤝 **Open to:** AI Engineer roles & collaborations · College pilots for CampusRAG Tutor · AI workshops for student communities · collaborations that help Indian students
 
 *Follow along — every star on a repo helps another student find these tools. ⭐*
 
@@ -180,16 +211,16 @@ I share the journey openly — demos, lessons and honest progress from Kadapa:
 
 ## 📬 Connect
 
-Let's connect — for AI Engineering opportunities, CampusRAG Tutor pilots, AI workshops, or collaborations that help Indian students. **Open to AI Engineering opportunities — interested in AI Engineer roles and ready to work.**
+Let's connect — for AI Engineering opportunities & collaborations, CampusRAG Tutor pilots, AI workshops, or collaborations that help Indian students. **Open to AI Engineering opportunities & collaborations — interested in AI Engineer roles and ready to work.**
 
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Sarabu_Manoj_Kumar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sarabu-manoj-kumar)
+[![Email](https://img.shields.io/badge/Email-shaivikagroups@gmail.com-0D9488?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shaivikagroups@gmail.com)
 [![X](https://img.shields.io/badge/X-@SarabuManojKumar-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/SarabuManojKumar)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-+91_79814_31094-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/917981431094)
 [![Instagram](https://img.shields.io/badge/Instagram-@sarabu.manoj.kumar-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/sarabu.manoj.kumar)
 [![YouTube](https://img.shields.io/badge/YouTube-@SarabuManojKumar-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@SarabuManojKumar)
-[![Email](https://img.shields.io/badge/Email-shaivikagroups@gmail.com-0D9488?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shaivikagroups@gmail.com)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-+91_79814_31094-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/917981431094)
 
 **🌐 Brand page:** https://sarabu-manoj-kumar-shaivika.vercel.app
 **🎓 CampusRAG Tutor:** https://campusrag-tutor-shaivika.vercel.app
