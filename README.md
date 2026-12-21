@@ -1,98 +1,168 @@
+<!-- Animated gradient header banner (capsule-render) -->
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=230&section=header&text=Sarabu%20Manoj%20Kumar&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%20Engineer%20at%20Shaivika%20Groups&descAlignY=56&descSize=19" width="100%" alt="Sarabu Manoj Kumar — AI Engineer at Shaivika Groups"/>
 
+<img src="https://github.com/SHARABUMANOJKUMAR.png" width="170" alt="Sarabu Manoj Kumar"/>
 
-<!-- PHOTO: upload your photo to this repo as profile.jpg and keep this line. Or delete this <img> and GitHub will still show your avatar above. -->
-<img src="https://github.com/SHARABUMANOJKUMAR.png" alt="Sarabu Manoj Kumar" width="160" style="border-radius: 50%;" />
+# 👋 Hi, I'm Sarabu Manoj Kumar
 
-# Sarabu Manoj Kumar — AI Engineer at Shaivika Groups
+### 🤖 AI Engineer at Shaivika Groups | Building AI Products for Indian Students
 
-### Building AI. Empowering People.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=8B5CF6&center=true&vCenter=true&width=760&lines=AI+Engineer;Open+to+AI+Engineering+Opportunities;Building+CampusRAG+Tutor;Teaching+Agentic+AI" alt="AI Engineer — Open to AI Engineering Opportunities — Building CampusRAG Tutor — Teaching Agentic AI"/>
 
-**AI Engineer at Shaivika Groups · Kadapa, Andhra Pradesh, India**
+<p><em>Building AI products and learning experiences for Indian students — from Kadapa, Andhra Pradesh.</em></p>
 
-*Building Technology. Empowering People. Creating Innovation.*
+<img src="https://img.shields.io/badge/Open%20to-AI%20Engineering%20Opportunities-16A34A?style=for-the-badge" alt="Open to AI Engineering opportunities"/>
+<img src="https://komarev.com/ghpvc/?username=SHARABUMANOJKUMAR&label=Profile%20views&color=6D28D9&style=for-the-badge" alt="Profile views"/>
 
-[![Brand Page](https://img.shields.io/badge/🌐_Brand_Page-Sarabu_Manoj_Kumar-6D28D9?style=for-the-badge)](https://sarabu-manoj-kumar-shaivika.vercel.app)
-[![CampusRAG Tutor](https://img.shields.io/badge/🎓_CampusRAG_Tutor-Try_Free-0D9488?style=for-the-badge)](https://campusrag-tutor-shaivika.vercel.app)
-[![Shaivika IT](https://img.shields.io/badge/Shaivika_IT_Technologies-Website-0B1026?style=for-the-badge)](https://shaivikaittechnologies.in)
-[![KaizenQ LMS](https://img.shields.io/badge/KaizenQ_LMS-Workshops-F59E0B?style=for-the-badge)](https://kaizenq.in)
+<p><strong>💼 Open to AI Engineering opportunities</strong> — interested in AI Engineer roles and ready to work.</p>
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=60&section=footer" width="100%" alt="Gradient divider"/>
 
-## 👋 About Me
+## 🙋 About Me
 
-I'm **Sarabu Manoj Kumar**, an AI Engineer at **Shaivika Groups** from **Kadapa, Andhra Pradesh**. I build practical AI products for Indian students, colleges and businesses — starting from a small town, shipping to real users.
+I'm an **AI Engineer at Shaivika Groups**, building AI products and learning experiences for Indian students — from Kadapa, Andhra Pradesh.
 
-My flagship product, **CampusRAG Tutor**, helps college students never miss a fee or exam deadline by answering their questions instantly from official college documents. Through **KaizenQ LMS by Shaivika Groups**, I teach Generative AI, LLMs and Agentic AI to students across India.
+- 🎓 I build practical AI tools that solve real student problems — like answers buried in college PDFs and notice boards.
+- 🧠 My focus areas: **RAG systems · LLM applications · Agentic AI · EdTech · AI for Indian languages**
+- 🤝 I teach and mentor through webinars and workshops, and I share the journey openly — demos, lessons and honest progress.
+- 💼 **Open to AI Engineering opportunities:** interested in AI Engineer roles and ready to work.
 
-> **My belief:** AI should answer in the student's language, from the college's own documents, with the source shown. Trust is the feature.
+## 🏢 Ventures
 
----
+The ventures I work on — AI products and education for India:
 
-## 🚀 Ventures
-
-| Venture | What it does | Link |
+| Venture | What it does | Status |
 |---|---|---|
-| **CampusRAG Tutor** | AI assistant answering college fee, exam & notice questions from official documents | [Try it free](https://campusrag-tutor-shaivika.vercel.app) |
-| **Shaivika IT Technologies** | Business websites, CRM & lead-generation systems | [shaivikaittechnologies.in](https://shaivikaittechnologies.in) |
-| **KaizenQ LMS by Shaivika Groups** | Live workshops on Generative AI, LLMs & Agentic AI | [kaizenq.in](https://kaizenq.in) |
-| **Shaivika Labs** | Research & development — experiments that become products | Part of Shaivika Groups |
-| **PR Builder** | Tools that help professionals build their presence | [prbuilder.xyz](https://www.prbuilder.xyz) |
+| **Shaivika Groups** | AI products & education for India | 🏢 Company |
+| **CampusRAG Tutor** | AI tutor answering from official college documents | 🟢 Live |
+| **KaizenQ LMS** | Agentic AI webinars & workshops | 🎓 Workshops |
+| **Shaivika AI Labs** | Experimental AI tools for students | 🔨 Building |
 
----
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=60&section=header" width="100%" alt="Gradient divider"/>
 
-## 🎓 Featured: CampusRAG Tutor
+## 🎓 Featured Project: CampusRAG Tutor
 
-**Never miss a college fee or exam deadline again.**
-
-Students miss deadlines because notices are buried in PDFs and boards — not because they are careless. CampusRAG Tutor turns a college's official notices into an AI assistant students can ask anytime:
+**Students miss deadlines because notices are buried in PDFs and boards — not because they are careless. CampusRAG Tutor fixes that.**
 
 - 💬 Ask in plain words: *"When is the exam fee last date?"*
 - 📄 Answers come **only from official college documents** — with the source shown
 - 🕚 Works at 11 PM the night before the deadline
 - 🗣️ Built for Indian students, including first-generation college students
 
+<div align="center">
+<a href="https://campusrag-tutor-shaivika.vercel.app"><img src="https://img.shields.io/badge/Try%20CampusRAG%20Tutor-Live%20Demo-6D28D9?style=for-the-badge&logo=vercel&logoColor=white" alt="Try CampusRAG Tutor — live demo"/></a>
+</div>
+
 **Try it:** https://campusrag-tutor-shaivika.vercel.app
 
-*Built with Retrieval-Augmented Generation (RAG). Want the simple explanation? Read my guide: [What Is RAG? A Student-Friendly Guide](https://sarabu-manoj-kumar-shaivika.vercel.app) (brand page).*
+*Built with Retrieval-Augmented Generation (RAG). Want the simple explanation? Read my guide: [What Is RAG? A Student-Friendly Guide](https://sarabu-manoj-kumar-shaivika.vercel.app/blog/what-is-rag)*
 
----
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=60&section=footer" width="100%" alt="Gradient divider"/>
 
-## 🛠️ What I Work With
+## 🎤 Bootcamps & Teaching Impact
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![LLMs](https://img.shields.io/badge/LLMs_%26_RAG-6D28D9?style=flat-square)
-![Agentic AI](https://img.shields.io/badge/Agentic_AI-0D9488?style=flat-square)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+As a **Generative AI mentor**, I have trained **250+ students** with hands-on experience in Generative AI. In the last few months, I have hosted bootcamps across **three states** — with the best feedback from participants.
+
+<div align="center">
+
+![250+ Students Trained](https://img.shields.io/badge/250%2B-Students%20Trained-6D28D9?style=for-the-badge)
+![3 States](https://img.shields.io/badge/3-States-0D9488?style=for-the-badge)
+![8+ Domains](https://img.shields.io/badge/8%2B-Domains-1E3A8A?style=for-the-badge)
+![Hands-on](https://img.shields.io/badge/Hands--on-Learning-F59E0B?style=for-the-badge)
+![Certified](https://img.shields.io/badge/Certification-Included-16A34A?style=for-the-badge)
+![Internships](https://img.shields.io/badge/Internship-Opportunities-DB2777?style=for-the-badge)
+
+</div>
+
+**Bootcamp topics:**
+
+![Git & GitHub](https://img.shields.io/badge/Git%20%26%20GitHub-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Generative AI](https://img.shields.io/badge/Generative%20AI-6D28D9?style=for-the-badge)
+
+- 🛠️ **Hands-on learning:** The bootcamps gave participants hands-on experience and certification across **8+ domains**.
+- 📝 **Career support:** Active participants received **resume building** and **portfolio building** support.
+- 💼 **Internships:** Some participants were provided **internship opportunities at Shaivika Groups**.
+- ⭐ **Participant feedback:** The bootcamps received the best feedback from participants.
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=60&section=header" width="100%" alt="Gradient divider"/>
+
+## 🧭 Core Expertise
+
+<div align="center">
+
+![Generative AI](https://img.shields.io/badge/Generative%20AI-6D28D9?style=for-the-badge&logo=googlegemini&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG-Retrieval--Augmented%20Generation-0D9488?style=for-the-badge)
+![LLMs](https://img.shields.io/badge/LLMs-Large%20Language%20Models-1E3A8A?style=for-the-badge)
+![Backend Development](https://img.shields.io/badge/Backend%20Development-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![AI Engineering](https://img.shields.io/badge/AI%20Engineering-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+
+</div>
+
+- ✨ **Generative AI** — I build generative AI products and learning experiences for Indian students, from CampusRAG Tutor to hands-on bootcamps.
+- 🔎 **RAG (Retrieval-Augmented Generation)** — I build RAG systems that answer only from trusted source documents, with the source shown.
+- 🧠 **LLMs** — I build LLM applications and teach Generative AI & LLMs through student-friendly guides, webinars and workshops.
+- ⚙️ **Backend Development** — I build the server-side services and APIs behind my AI web products, using Node.js with Supabase and Firebase.
+- 🚀 **AI Engineering** — I engineer AI products end to end, from RAG pipelines and LLM features to deployment on Vercel.
+
+## 🛠️ Tech Stack
+
+The languages, frameworks and platforms I use to build and ship AI products for students:
+
+### 💻 Languages & Frameworks
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+
+### 🤖 AI & Data
+
+![LLMs](https://img.shields.io/badge/LLMs_%26_RAG-6D28D9?style=for-the-badge)
+![Agentic AI](https://img.shields.io/badge/Agentic_AI-0D9488?style=for-the-badge)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+
+### ☁️ Platforms & Tools
+
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 *Focus areas: RAG systems · LLM applications · Agentic AI · EdTech · AI for Indian languages*
 
----
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=60&section=footer" width="100%" alt="Gradient divider"/>
 
-## 📊 GitHub Stats
+## 📊 GitHub Stats & Achievements
 
 <!-- These cards show REAL GitHub data automatically. If a card does not load, it is a temporary service issue — the numbers are never typed by hand. -->
 
 <div align="center">
 
-![Sarabu Manoj Kumar GitHub Stats](https://github-readme-stats.vercel.app/api?username=SHARABUMANOJKUMAR&show_icons=true&theme=tokyonight&hide_border=true)
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=SHARABUMANOJKUMAR&show_icons=true&theme=tokyonight&hide_border=true" alt="Sarabu Manoj Kumar GitHub Stats"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SHARABUMANOJKUMAR&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=SHARABUMANOJKUMAR&layout=compact&theme=tokyonight&hide_border=true)
+<img src="https://streak-stats.demolab.com?user=SHARABUMANOJKUMAR&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=SHARABUMANOJKUMAR&theme=tokyonight&hide_border=true)
+### 🏆 Achievement Cards
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SHARABUMANOJKUMAR&theme=tokyonight" alt="Profile achievement card"/>
+
+<img height="200" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=SHARABUMANOJKUMAR&theme=tokyonight" alt="GitHub achievement stats card"/>
+<img height="200" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=SHARABUMANOJKUMAR&theme=tokyonight" alt="Top languages by repo card"/>
+
+### 📈 Contribution Activity
+
+<img src="https://ghchart.rshah.org/8b5cf6/SHARABUMANOJKUMAR" alt="Contribution activity chart"/>
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=60&section=header" width="100%" alt="Gradient divider"/>
 
 ## 🏗️ Building in Public
 
@@ -100,14 +170,17 @@ I share the journey openly — demos, lessons and honest progress from Kadapa:
 
 - 🎓 **Teaching:** Generative AI & LLMs session for the **FMH community** (Dec 2026); Agentic AI webinars & workshops via **KaizenQ LMS by Shaivika Groups**
 - 🚀 **Shipping:** CampusRAG Tutor improvements, workshop demos and student tools — watch this space
+- 📄 **Latest (21 Dec 2026):** CampusRAG Tutor hackathon report published — [read the project report](https://drive.google.com/file/d/1UNM6N-qa7dnnUxSl9iBcU8jGganq_5-r/view?usp=drivesdk) · Mentoring the free **Agentic AI Webinar** on 22 Dec 2026
 - ✍️ **Writing:** Student-friendly guides on RAG & Agentic AI on my [brand page](https://sarabu-manoj-kumar-shaivika.vercel.app)
-- 🤝 **Open to:** College pilots for CampusRAG Tutor · AI workshops for student communities · collaborations that help Indian students
+- 🤝 **Open to:** AI Engineer roles · College pilots for CampusRAG Tutor · AI workshops for student communities · collaborations that help Indian students
 
 *Follow along — every star on a repo helps another student find these tools. ⭐*
 
----
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=60&section=footer" width="100%" alt="Gradient divider"/>
 
 ## 📬 Connect
+
+Let's connect — for AI Engineering opportunities, CampusRAG Tutor pilots, AI workshops, or collaborations that help Indian students. **Open to AI Engineering opportunities — interested in AI Engineer roles and ready to work.**
 
 <div align="center">
 
@@ -125,6 +198,4 @@ I share the journey openly — demos, lessons and honest progress from Kadapa:
 
 </div>
 
----
-
-##
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=90&section=footer&text=Thanks%20for%20visiting!&fontSize=22&fontColor=ffffff&animation=fadeIn" width="100%" alt="Thanks for visiting"/>
